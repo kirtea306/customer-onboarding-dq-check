@@ -1,0 +1,11 @@
+user_id,full_name,email,phone,kyc_status,signup_date
+USR-101,Ankit Sharma,ankit.sharma@gmail.com,9876543210,Verified,2026-08-01
+USR-102,Rohan Kulkarni,rohan.k@gmail.com,9823456781,Verified,2026-08-02
+USR-103,Pooja Nair,pooja.nair@yahoo.com,987654321,Verified,2026-08-03
+USR-104,Devansh Verma,,9911223344,Pending,2026-08-04
+USR-105,Meera Joshi,meera.joshi@gmail.com,9845012345,Rejected,2026-08-05
+USR-106,Siddharth Rao,sid.rao@outlook.com,9765432109,Verified,2026-08-06
+USR-107,Rohan Kulkarni,rohan.k@gmail.com,9823456781,Verified,2026-08-07
+USR-108,Kavita Singh,kavita.s@gmail.com,,Verified,2026-08-08
+USR-109,Arjun Das,arjun.das@gmail.com,9834567890,Verified,2026-08-09
+USR-110,Nisha Patel,nisha.patel@gmail.com,9900112233,Pending,2026-08-10
