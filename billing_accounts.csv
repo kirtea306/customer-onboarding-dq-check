@@ -1,0 +1,10 @@
+user_id,plan_type,billing_status,monthly_fee
+USR-101,Pro,Active,999
+USR-102,Basic,Active,499
+USR-103,Basic,Active,499
+USR-104,Basic,Inactive,499
+USR-105,Pro,Active,999
+USR-107,Basic,Active,499
+USR-108,Pro,Active,999
+USR-109,Pro,Active,999
+USR-110,Basic,Inactive,499
